@@ -111,6 +111,10 @@
     {
       "name": "v13.6.0",
       "digest": "259c42cba86be765e87fe121ecfc2a8f1074f4276ca5fa8d643c737ec97c63f3a90394a1264fa9ec089091de0e593435af0393fa1ba6214551043e733ff2842c"
+    },
+    {
+      "name": "v13.7.0",
+      "digest": "259c42cba86be765e87fe121ecfc2a8f1074f4276ca5fa8d643c737ec97c63f3a90394a1264fa9ec089091de0e593435af0393fa1ba6214551043e733ff2842c"
     }
   ]
 }
