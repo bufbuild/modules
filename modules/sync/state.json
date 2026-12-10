@@ -50,7 +50,7 @@
     },
     {
       "module_name": "googlechrome/lighthouse",
-      "latest_reference": "v13.7.0"
+      "latest_reference": "v13.8.0"
     },
     {
       "module_name": "googlecloudplatform/bq-schema-api",
@@ -78,7 +78,7 @@
     },
     {
       "module_name": "protocolbuffers/wellknowntypes",
-      "latest_reference": "v36.2"
+      "latest_reference": "v37.0"
     }
   ]
 }
