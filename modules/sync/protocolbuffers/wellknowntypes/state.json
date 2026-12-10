@@ -511,6 +511,10 @@
     {
       "name": "v36.2",
       "digest": "3e8040d233c15147282f1085604c7ea64c65d9b6cf2a56b269aba743316aab6324eed1877878499fcb9c8a901e6b38bfeff37dc35a0cb36b2217ee150c4c8738"
+    },
+    {
+      "name": "v37.0",
+      "digest": "6910a8f2b0a09a4e5d24faf85b1038b962118bd78308acb3e32c0e8d9515e33bb5f6e7b4b69293e40c9e3260515e044aaa34e5c141bfc584bb5213da1c3df156"
     }
   ]
 }
