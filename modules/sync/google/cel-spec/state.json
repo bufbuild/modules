@@ -99,6 +99,10 @@
     {
       "name": "v0.26.0",
       "digest": "51972d32d532a6c8054fd738fcf3767aaf376939035b53c2fedc47504b70adb89dde9ad4a7214d6961dc0e9f75930564d02bc3645e6e7b01a4213dfcf653cd42"
+    },
+    {
+      "name": "v0.27.0",
+      "digest": "b54089eb1b6a78be0445f288872c226fc1b55216ba1210b0d98e3a6774a3b1dbfc099e64aa1e7b99e6e9a7b10694c216b656591415829dfca213eef2b3dd9bcb"
     }
   ]
 }
