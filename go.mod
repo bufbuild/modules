@@ -3,7 +3,7 @@ module github.com/bufbuild/modules
 go 1.27
 
 require (
-	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20260825204119-511051f7f437.2
+	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20261204210525-474a40234d2e.2
 	buf.build/go/app v0.3.0
 	buf.build/go/protovalidate v1.4.1
 	buf.build/go/standard v0.1.1-0.20261123142522-61705666d6b1
@@ -14,7 +14,7 @@ require (
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/multierr v1.11.0
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/protobuf v1.37.0-rc.1
 )
