@@ -515,6 +515,10 @@
     {
       "name": "v37.0",
       "digest": "6910a8f2b0a09a4e5d24faf85b1038b962118bd78308acb3e32c0e8d9515e33bb5f6e7b4b69293e40c9e3260515e044aaa34e5c141bfc584bb5213da1c3df156"
+    },
+    {
+      "name": "v37.1",
+      "digest": "6910a8f2b0a09a4e5d24faf85b1038b962118bd78308acb3e32c0e8d9515e33bb5f6e7b4b69293e40c9e3260515e044aaa34e5c141bfc584bb5213da1c3df156"
     }
   ]
 }
