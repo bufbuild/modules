@@ -18,7 +18,7 @@
     },
     {
       "module_name": "cncf/xds",
-      "latest_reference": "dba9d589def2cd10099a3a64887d859188c2f57a"
+      "latest_reference": "4d933fe32d2f72a919861d907d11184ca90a9b37"
     },
     {
       "module_name": "envoyproxy/envoy",
@@ -50,7 +50,7 @@
     },
     {
       "module_name": "googlechrome/lighthouse",
-      "latest_reference": "v13.9.0"
+      "latest_reference": "v13.9.1"
     },
     {
       "module_name": "googlecloudplatform/bq-schema-api",
@@ -78,7 +78,7 @@
     },
     {
       "module_name": "protocolbuffers/wellknowntypes",
-      "latest_reference": "v37.0"
+      "latest_reference": "v37.1"
     }
   ]
 }
